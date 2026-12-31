@@ -1,0 +1,350 @@
+[
+ {
+  "file": "ethernight-club.mp3",
+  "title": "Ethernight Club",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "late-night-radio.mp3",
+  "title": "Late Night Radio",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "neon-laser-horizon.mp3",
+  "title": "Neon Laser Horizon",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "space-jazz.mp3",
+  "title": "Space Jazz",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "newer-wave.mp3",
+  "title": "Newer Wave",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "voxel-revolution.mp3",
+  "title": "Voxel Revolution",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "miami-nights-extended-theme.mp3",
+  "title": "Miami Nights - Extended Theme",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "limit-70.mp3",
+  "title": "Limit 70",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "galactic-rap.mp3",
+  "title": "Galactic Rap",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "beauty-flow.mp3",
+  "title": "Beauty Flow",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": []
+ },
+ {
+  "file": "jingle-bells.mp3",
+  "title": "Jingle Bells",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "christmas"
+  ]
+ },
+ {
+  "file": "deck-the-halls-b.mp3",
+  "title": "Deck the Halls B",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "christmas"
+  ]
+ },
+ {
+  "file": "we-wish-you-a-merry-christmas.mp3",
+  "title": "We Wish you a Merry Christmas",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "christmas"
+  ]
+ },
+ {
+  "file": "lotus.mp3",
+  "title": "Lotus",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "midautumn"
+  ]
+ },
+ {
+  "file": "ghost-story.mp3",
+  "title": "Ghost Story",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "halloween"
+  ]
+ },
+ {
+  "file": "spellbound.mp3",
+  "title": "Spellbound",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "halloween"
+  ]
+ },
+ {
+  "file": "meanwhile-in-bavaria.mp3",
+  "title": "Meanwhile in Bavaria",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "oktoberfest"
+  ]
+ },
+ {
+  "file": "pixel-peeker-polka-slower.mp3",
+  "title": "Pixel Peeker Polka - slower",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "oktoberfest"
+  ]
+ },
+ {
+  "file": "jalandhar.mp3",
+  "title": "Jalandhar",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "diwali",
+   "holi"
+  ]
+ },
+ {
+  "file": "desert-city.mp3",
+  "title": "Desert City",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "eid"
+  ]
+ },
+ {
+  "file": "galway.mp3",
+  "title": "Galway",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [
+   "stpatrick"
+  ]
+ },
+ {
+  "file": "two-guns-one-destiny.mp3",
+  "title": "Two Guns, One Destiny",
+  "artist": "Shane Ivers",
+  "site": "silvermansound.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "bad",
+  "lead": true
+ },
+ {
+  "file": "smoking-gun.mp3",
+  "title": "Smoking Gun",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "bad"
+ },
+ {
+  "file": "big-mojo.mp3",
+  "title": "Big Mojo",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "bad"
+ },
+ {
+  "file": "southern-gothic.mp3",
+  "title": "Southern Gothic",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "bad"
+ },
+ {
+  "file": "professor-umlaut.mp3",
+  "title": "Professor Umlaut",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "bad"
+ },
+ {
+  "file": "tango-de-manzana.mp3",
+  "title": "Tango de Manzana",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "bad"
+ },
+ {
+  "file": "netherworld-shanty.mp3",
+  "title": "Netherworld Shanty",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "bad"
+ },
+ {
+  "file": "devastation-and-revenge.mp3",
+  "title": "Devastation and Revenge",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "bad"
+ },
+ {
+  "file": "hall-of-the-mountain-king.mp3",
+  "title": "Hall of the Mountain King",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "crash",
+  "lead": true
+ },
+ {
+  "file": "final-count.mp3",
+  "title": "Final Count",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "crash"
+ },
+ {
+  "file": "habanera.mp3",
+  "title": "Habanera",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "crash"
+ },
+ {
+  "file": "surf-shimmy.mp3",
+  "title": "Surf Shimmy",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "good",
+  "lead": true
+ },
+ {
+  "file": "funky-chunk.mp3",
+  "title": "Funky Chunk",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "good"
+ },
+ {
+  "file": "beachfront-celebration.mp3",
+  "title": "Beachfront Celebration",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "good"
+ },
+ {
+  "file": "disco-con-tutti.mp3",
+  "title": "Disco con Tutti",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "rally",
+  "lead": true
+ },
+ {
+  "file": "hyperfun.mp3",
+  "title": "Hyperfun",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "rally"
+ },
+ {
+  "file": "pinball-spring-160.mp3",
+  "title": "Pinball Spring 160",
+  "artist": "Kevin MacLeod",
+  "site": "incompetech.com",
+  "license": "CC BY 4.0",
+  "themes": [],
+  "mood": "rally"
+ }
+]
